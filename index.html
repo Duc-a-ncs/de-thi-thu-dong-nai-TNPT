@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỳ Thi Thử Tốt Nghiệp THPT Năm 2026 Môn Toán - Đồng Nai</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- MathJax for rendering math formulas -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            startup: {
+                pageReady: () => {
+                    return MathJax.startup.defaultPageReady();
+                }
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .correct-bg { background-color: #dcfce7 !important; border-color: #22c55e !important; }
+        .wrong-bg { background-color: #fee2e2 !important; border-color: #ef4444 !important; }
+        .explanation { display: none; margin-top: 15px; padding: 15px; background-color: #f8fafc; border-left: 4px solid #3b82f6; border-radius: 4px; }
+        table.custom-table th, table.custom-table td { border: 1px solid #d1d5db; padding: 8px; text-align: center; }
+        table.custom-table th { background-color: #f3f4f6; font-weight: 600; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto bg-white p-6 md:p-10 rounded-xl shadow-lg">
+        
+        <!-- Header -->
+        <div class="text-center mb-8 border-b pb-6">
+            <h1 class="text-2xl font-bold uppercase text-blue-700">Sở Giáo Dục Và Đào Tạo Thành Phố Đồng Nai</h1>
+            <h2 class="text-xl font-semibold mt-2">Đề Thi Thử Tốt Nghiệp THPT Năm 2026 - Lần 2</h2>
+            <h3 class="text-lg font-medium mt-1">Môn: TOÁN</h3>
+            <p class="text-gray-600 italic mt-2">Thời gian làm bài: 90 phút, không kể thời gian phát đề</p>
+            <p class="font-bold text-red-600 mt-2">Mã đề thi: 0107</p>
+        </div>
+
+        <div id="quiz-container">
+            <!-- PHẦN I -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN I. Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q1_box">
+                    <p class="font-semibold">Câu 1. Họ nguyên hàm của hàm số $f(x) = 3x^2 + 2\sin x$ là</p>
+                    <div class="grid grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="A"> <span>A. $x^3 - 2\cos x + C$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="B"> <span>B. $x^3 + 2\cos x + C$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="C"> <span>C. $3x^3 + 2\cos x + C$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q1" value="D"> <span>D. $3x^3 - 2\cos x + C$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: A</strong><br>
+                        <em>Giải chi tiết:</em> Ta có $\int (3x^2 + 2\sin x) dx = x^3 - 2\cos x + C$.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q2_box">
+                    <p class="font-semibold">Câu 2. Trong không gian Oxyz, cho hai điểm $A(2; 3; 1)$ và $B(-4; -1; 5)$. Tọa độ trung điểm $M$ của đoạn thẳng $AB$ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="A"> <span>A. $M(6; 4; -4)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="B"> <span>B. $M(-6; -4; 4)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="C"> <span>C. $M(-1; 1; 3)$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q2" value="D"> <span>D. $M(-2; 2; 6)$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em> Tọa độ trung điểm $M = \left(\frac{2-4}{2}; \frac{3-1}{2}; \frac{1+5}{2}\right) = (-1; 1; 3)$.
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q3_box">
+                    <p class="font-semibold">Câu 3. Gọi $\Delta$ là tiếp tuyến của đồ thị hàm số $y = x^3 + 3x$ tại điểm có hoành độ bằng 1. Hệ số góc của $\Delta$ bằng</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="A"> <span>A. 4.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="B"> <span>B. 6.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="C"> <span>C. 1.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q3" value="D"> <span>D. 3.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em> Đạo hàm $y' = 3x^2 + 3$. Hệ số góc tại $x_0=1$ là $k = y'(1) = 3(1)^2 + 3 = 6$.
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q4_box">
+                    <p class="font-semibold">Câu 4. Cho cấp số nhân $(u_n)$ có $u_2 = 6, u_3 = 12$. Công bội của cấp số nhân $(u_n)$ bằng</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="A"> <span>A. 6.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="B"> <span>B. $\frac{1}{2}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="C"> <span>C. 2.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q4" value="D"> <span>D. 3.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em> Công bội $q = \frac{u_3}{u_2} = \frac{12}{6} = 2$.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q5_box">
+                    <p class="font-semibold">Câu 5. Trong không gian Oxyz, cho mặt cầu $(S)$ có tâm $I(2; -3; -4)$ và tiếp xúc với mặt phẳng $(Oxy)$. Bán kính của mặt cầu $(S)$ bằng</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="A"> <span>A. 3.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="B"> <span>B. 16.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="C"> <span>C. 4.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q5" value="D"> <span>D. 2.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em> Mặt phẳng $(Oxy)$ có phương trình $z=0$. Bán kính mặt cầu tiếp xúc $(Oxy)$ bằng khoảng cách từ tâm I tới mặt phẳng: $R = d(I, (Oxy)) = |-4| = 4$.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q6_box">
+                    <p class="font-semibold">Câu 6. Cho hàm số $f(x)$ thỏa mãn $\int_{-2}^{1} f(x) dx = 2$. Tính $\int_{-2}^{1} (1 + f(x)) dx$.</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="A"> <span>A. 1.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="B"> <span>B. -1.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="C"> <span>C. -5.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q6" value="D"> <span>D. 5.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em> $\int_{-2}^{1} (1 + f(x)) dx = \int_{-2}^{1} 1 dx + \int_{-2}^{1} f(x) dx = (1 - (-2)) + 2 = 3 + 2 = 5$.
+                    </div>
+                </div>
+
+                <!-- Q7 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q7_box">
+                    <p class="font-semibold">Câu 7. Cho hàm số $y=f(x)$ có bảng biến thiên như hình bên dưới.</p>
+                    <img src="7I.png" alt="Bảng biến thiên câu 7" class="max-w-md h-auto mt-2 mb-4 border rounded" onerror="this.style.display='none'">
+                    
+                    <p class="font-semibold">Giá trị cực đại của hàm số $f(x)$ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="A"> <span>A. 3.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="B"> <span>B. 2.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="C"> <span>C. -2.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q7" value="D"> <span>D. -1.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: A</strong><br>
+                        <em>Giải chi tiết:</em> Dựa vào đồ thị (ảnh 7I.png) hoặc cấu trúc thông thường, tại điểm mà đạo hàm đổi từ dương sang âm ($x=-1$), giá trị cực đại tương ứng của hàm số là $y=3$.
+                    </div>
+                </div>
+
+                <!-- Q8 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q8_box">
+                    <p class="font-semibold">Câu 8. Trong không gian Oxyz, phương trình chính tắc của đường thẳng đi qua $M(2; 1; 1)$ và có vectơ chỉ phương $\vec{u} = (2; -1; 3)$ là</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="A"> <span>A. $\frac{x+2}{2} = \frac{y-1}{1} = \frac{z+3}{1}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="B"> <span>B. $\frac{x-2}{2} = \frac{y+1}{1} = \frac{z-3}{1}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="C"> <span>C. $\frac{x-2}{2} = \frac{y-1}{-1} = \frac{z-1}{3}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q8" value="D"> <span>D. $\frac{x+2}{2} = \frac{y+1}{-1} = \frac{z+1}{3}$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: C</strong><br>
+                        <em>Giải chi tiết:</em> Phương trình chính tắc của đường thẳng đi qua $M(x_0, y_0, z_0)$ có VTCP $\vec{u}(a,b,c)$ là $\frac{x-x_0}{a} = \frac{y-y_0}{b} = \frac{z-z_0}{c} \Rightarrow \frac{x-2}{2} = \frac{y-1}{-1} = \frac{z-1}{3}$.
+                    </div>
+                </div>
+
+                <!-- Q9 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q9_box">
+                    <p class="font-semibold">Câu 9. Hàm số $y = \sin x$ tuần hoàn với chu kỳ</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="A"> <span>A. $T = 3\pi$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="B"> <span>B. $T = 2\pi$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="C"> <span>C. $T = \frac{\pi}{2}$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q9" value="D"> <span>D. $T = \pi$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em> Hàm số lượng giác $y = \sin x$ và $y = \cos x$ tuần hoàn với chu kỳ cơ bản $T = 2\pi$.
+                    </div>
+                </div>
+
+                <!-- Q10 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q10_box">
+                    <p class="font-semibold">Câu 10. Một mẫu số liệu ghép nhóm có tứ phân vị là $Q_1 = 3, Q_2 = 5, Q_3 = 9$. Khoảng tứ phân vị của mẫu số liệu này là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="A"> <span>A. 2.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="B"> <span>B. 6.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="C"> <span>C. 4.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q10" value="D"> <span>D. 5.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em> Khoảng tứ phân vị được tính bằng công thức: $\Delta_Q = Q_3 - Q_1 = 9 - 3 = 6$.
+                    </div>
+                </div>
+
+                <!-- Q11 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q11_box">
+                    <p class="font-semibold">Câu 11. Cho hai biến cố A, B có $P(B) = 0,6$ và $P(A|B) = 0,5$. Khi đó $P(AB)$ bằng</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="A"> <span>A. 0,5.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="B"> <span>B. 0,3.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="C"> <span>C. 0,8.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q11" value="D"> <span>D. 0,6.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: B</strong><br>
+                        <em>Giải chi tiết:</em> Theo định nghĩa xác suất có điều kiện: $P(A|B) = \frac{P(AB)}{P(B)} \Rightarrow P(AB) = P(A|B) \cdot P(B) = 0,5 \times 0,6 = 0,3$.
+                    </div>
+                </div>
+
+                <!-- Q12 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p1_q12_box">
+                    <p class="font-semibold">Câu 12. Nghiệm của phương trình $\log_2(x - 1) = 3$ là</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-3">
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="A"> <span>A. 8.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="B"> <span>B. $x = 7$.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="C"> <span>C. 5.</span></label>
+                        <label class="flex items-center space-x-2"><input type="radio" name="p1_q12" value="D"> <span>D. $x = 9$.</span></label>
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: D</strong><br>
+                        <em>Giải chi tiết:</em> $\log_2(x-1) = 3 \Leftrightarrow x - 1 = 2^3 \Leftrightarrow x - 1 = 8 \Leftrightarrow x = 9$.
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN II -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN II. Thí sinh trả lời từ câu 1 đến câu 4. Mỗi ý a), b), c), d) ở mỗi câu hỏi, thí sinh chọn đúng hoặc sai.
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p2_q1_box">
+                    <p class="font-semibold">Câu 1. Cho hàm số $y = x - 3 + \frac{1}{x-1}$ có đồ thị là $(C)$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Tập xác định của hàm số là $D = \mathbb{R} \setminus \{1\}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Tiệm cận xiên của $(C)$ là đường thẳng $y = x - 3$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Điểm $I(1; -2)$ là tâm đối xứng của $(C)$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Gọi $A, B$ là hai điểm cực trị của $(C)$. Khi đó, ba điểm $A, B$ và $M(3; -2)$ thẳng hàng.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q1_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Đúng, c - Đúng, d - Đúng</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Điều kiện $x-1 \neq 0 \Leftrightarrow x \neq 1 \Rightarrow D = \mathbb{R} \setminus \{1\}$ (a đúng).<br>
+                        - Khi $x \to \pm \infty$, $\frac{1}{x-1} \to 0$ nên tiệm cận xiên là $y=x-3$ (b đúng).<br>
+                        - Giao điểm TCĐ $x=1$ và TCX $y=x-3$ là $I(1;-2)$, đây là tâm đối xứng của đồ thị (c đúng).<br>
+                        - Cực trị: $y' = 1 - \frac{1}{(x-1)^2} = 0 \Leftrightarrow x=2$ hoặc $x=0$. Điểm cực đại $B(0; -4)$ và cực tiểu $A(2; 0)$. Ta xét $\vec{AM} = (3-2; -2-0) = (1; -2)$ và $\vec{AB} = (0-2; -4-0) = (-2; -4)$. Dễ thấy $\vec{AB} = -2\vec{AM}$ nên 3 điểm $A, B, M$ thẳng hàng (d đúng).
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p2_q2_box">
+                    <p class="font-semibold">Câu 2. Một xét nghiệm chẩn đoán bệnh X có độ nhạy (xác suất người mắc bệnh có kết quả dương tính) là 95% và độ đặc hiệu (xác suất người không mắc bệnh có kết quả âm tính) là 99%. Tỉ lệ mắc bệnh X trong cộng đồng là 0,5%. Chọn ngẫu nhiên một người trong cộng đồng để thực hiện xét nghiệm.<br>Gọi biến cố A :"người được xét nghiệm mắc bệnh"; biến cố B :"kết quả xét nghiệm dương tính".</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) $P(A) = 0,005$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) $P(B|\bar{A}) = 0,01$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) $P(B) = 0,02$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Nếu xảy ra kết quả dương tính thì xác suất mắc bệnh lớn hơn 0,5.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q2_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Đúng, c - Sai, d - Sai</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - $P(A) = 0,5\% = 0,005$ (a đúng).<br>
+                        - $P(B|\bar{A})$ là xác suất dương tính khi không mắc bệnh = $1 - 99\% = 1\% = 0,01$ (b đúng).<br>
+                        - $P(B) = P(B|A)P(A) + P(B|\bar{A})P(\bar{A}) = 0,95 \times 0,005 + 0,01 \times 0,995 = 0,0147 \neq 0,02$ (c sai).<br>
+                        - Theo Bayes: $P(A|B) = \frac{P(B|A)P(A)}{P(B)} = \frac{0,00475}{0,0147} \approx 32,3\% < 0,5$ (d sai).
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p2_q3_box">
+                    <p class="font-semibold">Câu 3. Trong không gian Oxyz (đơn vị trên các trục là mét), mặt sân quảng trường trùng với mặt phẳng $(Oxy)$. Một tác phẩm nghệ thuật hình cầu $(S)$ có phương trình $(x + 10\sqrt{3})^2 + y^2 + (z - 30)^2 = 100$. Xét tại thời điểm 14h, lúc này phương của các tia nắng mặt trời được xác định bởi vectơ $\vec{u} = (1; 0; -\sqrt{3})$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Mặt cầu $(S)$ có tâm $I(-10\sqrt{3}; 0; 30)$ và bán kính $R = 10$ (m).</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Phương trình đường thẳng chứa tia nắng đi qua tâm mặt cầu là $\begin{cases} x = -10\sqrt{3} + t \\ y = 0 \\ z = 30 - \sqrt{3}t \end{cases}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Gọi $K$ là hình chiếu của tâm $I$ theo phương tia nắng trên mặt sân, khi đó $K(10\sqrt{3}; 0; 0)$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Biết rằng hình chiếu của mặt cầu lên mặt sân là một elip, tiêu cự của elip bằng $\frac{20}{\sqrt{3}}$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q3_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Đúng, c - Sai, d - Đúng</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Từ pt mặt cầu suy ra tọa độ $I, R$ (a đúng). Phương trình tia đi qua $I$ với vtcp $\vec{u}$ hoàn toàn khớp (b đúng).<br>
+                        - K nằm trên $(Oxy)$ nên $z=0 \Rightarrow 30 - \sqrt{3}t = 0 \Rightarrow t = 10\sqrt{3}$. Khi đó $x = -10\sqrt{3} + 10\sqrt{3} = 0 \Rightarrow K(0;0;0)$ (c sai).<br>
+                        - Góc chiếu sáng $\alpha$ (giữa đường thẳng và mp) tính bằng $\sin\alpha = \frac{|\vec{u}\cdot\vec{k}|}{|\vec{u}|} = \frac{\sqrt{3}}{2} \Rightarrow \alpha = 60^\circ$. Bán trục lớn $a = \frac{R}{\sin 60^\circ} = \frac{20}{\sqrt{3}}$, bán trục nhỏ $b=R=10$. Tiêu cự $2c = 2\sqrt{a^2-b^2} = \frac{20}{\sqrt{3}}$ (d đúng).
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p2_q4_box">
+                    <p class="font-semibold">Câu 4. Một hồ thủy lợi được tạo ra để điều hòa... vận hành an toàn khi thể tích nước bên trong nó nằm trong khoảng từ $20\ 000\ m^3$ đến $60\ 000\ m^3$. Sau một cơn mưa, người ta quan sát hồ trong 6 giờ liên tục và đo được lưu lượng nước (tốc độ thay đổi của lượng nước) trong hồ là $Q(t) = 1000t^3 - 8000t^2 + 12000t$. (với $Q(t) > 0$ là nước thu vào lớn hơn xả ra; $Q(t) < 0$ là ngược lại). Biết rằng tại thời điểm bắt đầu quan sát, trong hồ có $50\ 000\ m^3$.</p>
+                    <table class="w-full text-left border-collapse border border-gray-300 mt-3">
+                        <tr class="bg-gray-50"><th class="border p-2">Mệnh đề</th><th class="border p-2 w-20 text-center">Đúng</th><th class="border p-2 w-20 text-center">Sai</th></tr>
+                        <tr>
+                            <td class="border p-2">a) Sau 2 giờ quan sát, thể tích nước trong hồ là $50000 + \int_0^2 Q(t) dt\ m^3$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_a" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_a" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">b) Trong khoảng thời gian từ 0 đến 4 giờ, thể tích nước trong hồ luôn tăng.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_b" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_b" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">c) Trong 6 giờ đầu quan sát, thể tích nước lớn nhất trong hồ là $\frac{170\ 000}{3}\ m^3$.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_c" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_c" value="F"></td>
+                        </tr>
+                        <tr>
+                            <td class="border p-2">d) Trong 6 giờ đầu quan sát, hồ luôn vận hành an toàn.</td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_d" value="T"></td>
+                            <td class="border p-2 text-center"><input type="radio" name="p2_q4_d" value="F"></td>
+                        </tr>
+                    </table>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: a - Đúng, b - Sai, c - Đúng, d - Sai</strong><br>
+                        <em>Giải chi tiết:</em><br>
+                        - Công thức tính thể tích dồn tích phân là chuẩn xác (a đúng).<br>
+                        - $Q(t) = 1000t(t-2)(t-6)$. Suy ra $Q(t)<0$ trên khoảng $(2; 6)$. Do đó trên $(0; 4)$ thể tích không hề luôn tăng (b sai).<br>
+                        - Thể tích đạt cực đại tại $t=2$, $V(2) = 50000 + 1000\left(\frac{16}{4} - \frac{64}{3} + \frac{48}{2}\right) = \frac{170\ 000}{3} \approx 56666.7\ m^3$ (c đúng).<br>
+                        - Tại $t=6$, $V(6) = V(2) + \int_2^6 Q(t) dt = \frac{170000}{3} - \frac{128000}{3} = 14000\ m^3$. Thể tích này nhỏ hơn ngưỡng an toàn $20\ 000\ m^3$ (d sai).
+                    </div>
+                </div>
+            </div>
+
+            <!-- PHẦN III -->
+            <div class="mb-10">
+                <h3 class="text-xl font-bold bg-blue-100 text-blue-800 p-3 rounded mb-4">
+                    PHẦN III. Thí sinh trả lời từ câu 1 đến câu 6.
+                </h3>
+
+                <!-- Q1 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q1_box">
+                    <p class="font-semibold">Câu 1. Một Pikachu khám phá "mê cung kỳ lạ" trong mặt phẳng Oxy, xuất phát từ O và bước đi vô hạn bước theo quy luật sau:<br>
+                    - Bước đầu tiên: Dài 8 đơn vị theo tia Ox.<br>
+                    - Các bước sau: Luôn rẽ trái $90^\circ$ so với bước liền trước và dài bằng $\frac{3}{4}$ bước liền trước.</p>
+                    <img src="1III.png" alt="Sơ đồ mê cung" class="max-w-md h-auto mt-2 mb-4 border rounded" onerror="this.style.display='none'">
+                    <p class="font-semibold">Biết rằng, với hành trình như trên thì Pikachu sẽ tiến đến điểm M. Độ dài đoạn thẳng OM bằng bao nhiêu đơn vị?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q1" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 6.4 (hoặc 32/5)</strong><br>
+                        <em>Giải chi tiết:</em> Hành trình tạo thành 2 cấp số nhân lùi vô hạn trên 2 trục: <br>
+                        Trục hoành: $x = 8 - 8\left(\frac{3}{4}\right)^2 + 8\left(\frac{3}{4}\right)^4 - ... = \frac{8}{1 - (-9/16)} = 5.12$.<br>
+                        Trục tung: $y = 8\left(\frac{3}{4}\right) - 8\left(\frac{3}{4}\right)^3 + ... = \frac{6}{1 - (-9/16)} = 3.84$.<br>
+                        $OM = \sqrt{x^2 + y^2} = \sqrt{5.12^2 + 3.84^2} = 6.4$.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q2_box">
+                    <p class="font-semibold">Câu 2. An chơi trò chơi Minesweeper (gỡ mìn) ... trên một "bãi mìn" có 27 quả mìn ẩn dưới 27 ô vuông trong bảng $9 \times 9$. ... Hai ô đầu tiên An mở là ô ngay phía trên và ô ngay phía dưới ô trung tâm, hai số "cảnh báo" lần lượt là 4 và 1.</p>
+                    <img src="2III.png" alt="Bảng Minesweeper" class="max-w-md h-auto mt-2 mb-4 border rounded" onerror="this.style.display='none'">
+                    <p class="font-semibold">Nếu ô tiếp theo An mở là ô trung tâm thì xác suất An thua cuộc ngay sau khi mở ô trung tâm là bao nhiêu (không làm tròn các kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q2" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 0.23</strong><br>
+                        <em>Giải chi tiết:</em> Thiết lập biến đếm số mìn chung $k$ giữa lân cận ô trên và lân cận ô dưới (3 ô ngang hàng chứa ô trung tâm). Ta lập được 2 trường hợp hợp lệ: $k=0$ và $k=1$. Xác suất rơi vào nhánh có $k=1$ (chỉ khi đó ô trung tâm mới có nguy cơ là mìn) tính được $P \approx 0.232$. Làm tròn thành $0.23$.
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q3_box">
+                    <p class="font-semibold">Câu 3. Một chiếc cối đá có lòng cối là một paraboloid tròn xoay (có mặt cắt qua trục là parabol như hình bên), với miệng cối là đường tròn có đường kính 40 cm và chiều sâu lòng cối là 30 cm. Biết rằng thể tích của lòng cối bằng $a\pi$ (cm$^3$), giá trị $a$ bằng bao nhiêu?</p>
+                    <img src="3III.png" alt="Cối đá" class="max-w-md h-auto mt-2 mb-4 border rounded" onerror="this.style.display='none'">
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q3" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 6000</strong><br>
+                        <em>Giải chi tiết:</em> Áp dụng công thức thể tích khối paraboloid tròn xoay: $V = \frac{1}{2} \pi R^2 h = \frac{1}{2} \pi \cdot 20^2 \cdot 30 = 6000\pi \Rightarrow a = 6000$.
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q4_box">
+                    <p class="font-semibold">Câu 4. Giá trị nhỏ nhất của hàm số $y = x - 4\sqrt{x}$ trên đoạn $[0; 9]$ bằng bao nhiêu?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q4" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: -4</strong><br>
+                        <em>Giải chi tiết:</em> Đặt $t = \sqrt{x} \in [0; 3]$. Khảo sát $y = t^2 - 4t$ trên $[0; 3]$. Hàm số đạt min tại đỉnh $t=2 \Rightarrow x=4 \Rightarrow y = -4$.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q5_box">
+                    <p class="font-semibold">Câu 5. Một thiết bị có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với $AB = 9$ dm, $AD = 12$ dm, $AA' = 11$ dm, bên trong thiết bị này có 2 vách ngăn có độ dày không đáng kể... Người ta làm một đường ống giải nhiệt thiết bị, gồm 3 đoạn ống thẳng nối tiếp nhau từ điểm A đến C'. Độ dài nhỏ nhất của đường ống giải nhiệt thiết bị là bao nhiêu dm?</p>
+                    <img src="5III.png" alt="Sơ đồ thiết bị" class="max-w-md h-auto mt-2 mb-4 border rounded" onerror="this.style.display='none'">
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q5" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 20</strong><br>
+                        <em>Giải chi tiết:</em> Đoạn ống đâm xuyên vuông góc qua vùng giữa 2 vách có độ dài thẳng góc là $9 - 6 = 3$ dm. Hai phân đoạn còn lại nối từ A và C' vào 2 điểm tiếp xúc vách cần phải thỏa mãn dịch chuyển độ dài mặt bằng là $\sqrt{9^2 + 12^2} = 15$ và độ cao còn lại là $6 + (11 - 9) = 8$. Quãng đường chéo gộp là $\sqrt{15^2 + 8^2} = 17$. Tổng độ dài tối thiểu: $17 + 3 = 20$.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="mb-6 p-4 border rounded-lg" id="p3_q6_box">
+                    <p class="font-semibold">Câu 6. Sự tăng trưởng dân số được ước tính theo công thức tăng trưởng mũ $A = Pe^{rt}$. ... Nếu tỉ lệ tăng dân số hằng năm của thành phố Đồng Nai được duy trì ổn định ở mức 1,32% thì sau 10 năm nữa dân số thành phố đạt bao nhiêu triệu người (không làm tròn kết quả phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm)?</p>
+                    <div class="mt-3 flex items-center">
+                        <label class="font-bold mr-2 text-blue-800">Đáp án:</label>
+                        <input type="text" name="p3_q6" class="border-2 border-gray-300 p-2 rounded focus:outline-none focus:border-blue-500 w-40 text-center font-semibold text-lg" placeholder="...">
+                    </div>
+                    <div class="explanation">
+                        <strong>Đáp án đúng: 5.13 (hoặc 5,13)</strong><br>
+                        <em>Giải chi tiết:</em> $A = 4.5 \cdot e^{0.0132 \times 10} = 4.5 \cdot e^{0.132} \approx 5.1349$. Làm tròn phần trăm ta được 5.13.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button & Score Display -->
+            <div class="mt-8 text-center border-t pt-6">
+                <button id="submitBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-xl shadow transition duration-300">Kết Thúc và Nộp Bài</button>
+                
+                <div id="resultBox" class="hidden mt-6 p-6 rounded-lg text-left shadow-md">
+                    <h2 class="text-3xl font-bold text-center mb-4" id="totalScore">Điểm của bạn: 0 / 10</h2>
+                    <p class="text-center text-gray-600 mb-6">Đã hiển thị lời giải chi tiết bên dưới mỗi câu hỏi.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        const answers_p1 = {
+            'p1_q1': 'A', 'p1_q2': 'C', 'p1_q3': 'B', 'p1_q4': 'C',
+            'p1_q5': 'C', 'p1_q6': 'D', 'p1_q7': 'A', 'p1_q8': 'C',
+            'p1_q9': 'B', 'p1_q10': 'B', 'p1_q11': 'B', 'p1_q12': 'D'
+        };
+
+        const answers_p2 = {
+            // T = True (Đúng), F = False (Sai)
+            'p2_q1': { 'a': 'T', 'b': 'T', 'c': 'T', 'd': 'F' },
+            'p2_q2': { 'a': 'T', 'b': 'T', 'c': 'F', 'd': 'F' },
+            'p2_q3': { 'a': 'T', 'b': 'T', 'c': 'F', 'd': 'T' },
+            'p2_q4': { 'a': 'T', 'b': 'F', 'c': 'T', 'd': 'F' }
+        };
+
+        const answers_p3 = {
+            'p3_q1': ['6.4', '6,4', '32/5'],
+            'p3_q2': ['0.23', '0,23'],
+            'p3_q3': ['6000'],
+            'p3_q4': ['-4'],
+            'p3_q5': ['20'],
+            'p3_q6': ['5.13', '5,13']
+        };
+
+        document.getElementById('submitBtn').addEventListener('click', function() {
+            if(confirm("Bạn có chắc chắn muốn nộp bài?")) {
+                calculateScore();
+                this.style.display = 'none';
+            }
+        });
+
+        function calculateScore() {
+            let totalScore = 0;
+
+            // Chấm Phần 1 (0.25đ / câu)
+            for (let q in answers_p1) {
+                let box = document.getElementById(q + '_box');
+                let selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected && selected.value === answers_p1[q]) {
+                    totalScore += 0.25;
+                    box.classList.add('correct-bg');
+                } else {
+                    box.classList.add('wrong-bg');
+                }
+            }
+
+            // Chấm Phần 2 (1đ/câu, theo luật 4/3/2/1 ý đúng)
+            for (let q in answers_p2) {
+                let box = document.getElementById(q + '_box');
+                let correctCount = 0;
+                let answered = false;
+
+                for (let sub in answers_p2[q]) {
+                    let name = `${q}_${sub}`;
+                    let selected = document.querySelector(`input[name="${name}"]:checked`);
+                    if (selected) {
+                        answered = true;
+                        if (selected.value === answers_p2[q][sub]) {
+                            correctCount++;
+                        }
+                    }
+                }
+
+                if (correctCount === 4) totalScore += 1.0;
+                else if (correctCount === 3) totalScore += 0.5;
+                else if (correctCount === 2) totalScore += 0.25;
+                else if (correctCount === 1) totalScore += 0.1;
+
+                if (correctCount === 4) box.classList.add('correct-bg');
+                else if(answered) box.classList.add('wrong-bg');
+            }
+
+            // Chấm Phần 3 (0.5đ / câu)
+            for (let q in answers_p3) {
+                let box = document.getElementById(q + '_box');
+                let input = document.querySelector(`input[name="${q}"]`);
+                let val = input.value.trim().replace(/\s+/g, ''); // Bỏ khoảng trắng
+                
+                let isCorrect = answers_p3[q].includes(val);
+                if (isCorrect) {
+                    totalScore += 0.5;
+                    box.classList.add('correct-bg');
+                } else {
+                    box.classList.add('wrong-bg');
+                }
+            }
+
+            // Hiển thị kết quả & Lời giải
+            let resultBox = document.getElementById('resultBox');
+            resultBox.classList.remove('hidden');
+            
+            // Xử lý làm tròn để tránh lỗi số học Javascript
+            totalScore = Math.round(totalScore * 100) / 100;
+            
+            let colorClass = totalScore >= 5 ? 'text-green-600' : 'text-red-600';
+            document.getElementById('totalScore').innerHTML = `Điểm của bạn: <span class="${colorClass}">${totalScore} / 10</span>`;
+            
+            if(totalScore >= 8) resultBox.classList.add('bg-green-100');
+            else if(totalScore >= 5) resultBox.classList.add('bg-blue-100');
+            else resultBox.classList.add('bg-red-100');
+
+            // Khóa tất cả input
+            let allInputs = document.querySelectorAll('input');
+            allInputs.forEach(input => input.disabled = true);
+
+            // Hiện giải thích
+            let explanations = document.querySelectorAll('.explanation');
+            explanations.forEach(exp => exp.style.display = 'block');
+
+            // Render lại MathJax sau khi hiện các vùng ẩn
+            if (window.MathJax && window.MathJax.typesetPromise) {
+                MathJax.typesetPromise().then(() => {
+                    console.log('MathJax re-render complete');
+                });
+            }
+
+            // Cuộn lên xem điểm
+            window.scrollTo({ top: resultBox.offsetTop - 50, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
